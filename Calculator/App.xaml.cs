@@ -4,6 +4,7 @@ public partial class App : Application
 {
     private readonly MainPage _mainPage;
 
+    // MainPage приходит из контейнера зависимостей (см. MauiProgram.cs)
     public App(MainPage mainPage)
     {
         InitializeComponent();
