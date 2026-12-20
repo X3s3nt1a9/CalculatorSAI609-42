@@ -1,5 +1,6 @@
 namespace CalculatorCore;
 
+/// <summary>Одна запись истории: выражение и результат.</summary>
 public class HistoryItem
 {
     public string Expression { get; }
