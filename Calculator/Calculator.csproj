@@ -1,7 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<!-- По методичке разработка ведётся на одной платформе — Windows -->
 		<TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
 
 		<OutputType>Exe</OutputType>
@@ -11,17 +10,13 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 
-		<!-- Отображаемое имя -->
 		<ApplicationTitle>Калькулятор</ApplicationTitle>
 
-		<!-- Идентификатор приложения -->
 		<ApplicationId>com.companyname.calculator</ApplicationId>
 
-		<!-- Версии -->
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
 		<ApplicationVersion>1</ApplicationVersion>
 
-		<!-- Запуск без MSIX-пакета (как в вашем текущем проекте) -->
 		<WindowsPackageType>None</WindowsPackageType>
 
 		<SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>

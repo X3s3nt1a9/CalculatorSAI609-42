@@ -1,9 +1,5 @@
 namespace CalculatorCore;
 
-/// <summary>
-/// Вычислительное ядро: только математика, ничего не знает про дисплей и кнопки.
-/// Символы операций: + − × ÷ (минус и деление — именно эти, не дефис и не слэш).
-/// </summary>
 public class CalculatorEngine
 {
     public double Calculate(double a, string operation, double b)
@@ -25,7 +21,6 @@ public class CalculatorEngine
         }
     }
 
-    /// <summary>Процент: сколько составляют percent процентов от baseValue.</summary>
     public double Percent(double baseValue, double percent)
     {
         return Check(baseValue * percent / 100);
@@ -50,7 +45,6 @@ public class CalculatorEngine
         return 1 / x;
     }
 
-    // Слишком большое число (бесконечность) тоже считаем ошибкой.
     private static double Check(double result)
     {
         if (double.IsInfinity(result) || double.IsNaN(result))
